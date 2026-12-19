@@ -55,7 +55,7 @@ python3 -m http.server 8000
 
 Deployed with **Vercel**:
 
-> 🔗 `https://shopsphere.vercel.app`
+> 🔗 [https://ecommerce-landing-rho.vercel.app](https://ecommerce-landing-rho.vercel.app)
 
 ---
 
