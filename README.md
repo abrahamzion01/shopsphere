@@ -53,9 +53,9 @@ python3 -m http.server 8000
 
 ## 🌐 Live Demo
 
-Deployed with **Vercel**:
+Deployed with **Vercel** (auto-deploys on every push to `main`):
 
-> 🔗 [https://ecommerce-landing-rho.vercel.app](https://ecommerce-landing-rho.vercel.app)
+> 🔗 [https://shopsphere-rose-seven.vercel.app](https://shopsphere-rose-seven.vercel.app)
 
 ---
 
