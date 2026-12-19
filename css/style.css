@@ -1,0 +1,73 @@
+/* =====================================================================
+   ShopSphere — Custom styles (Bootstrap 5 + CSS variables)
+   ===================================================================== */
+
+:root {
+  --bg-soft: #f8f9fa;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px; /* offset for the sticky navbar */
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------- Navbar ---------- */
+#mainNavbar {
+  background-color: var(--bs-body-bg);
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+}
+
+.hero {
+  background: radial-gradient(
+    1200px 600px at 15% -10%,
+    var(--bs-primary-bg-subtle),
+    transparent 60%
+  );
+}
+
+/* ---------- Product cards ---------- */
+.product-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.product-card .card-img-top {
+  object-fit: cover;
+  height: 220px;
+  background-color: var(--bg-soft);
+}
+
+/* ---------- Filter buttons ---------- */
+.filter-btn.active {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #fff;
+}
+
+/* ---------- Scroll-to-top button ---------- */
+#scrollTopBtn {
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1080;
+  width: 46px;
+  height: 46px;
+  transition: opacity 0.3s ease;
+}
+
+/* ---------- Dark-mode refinements ---------- */
+[data-bs-theme="dark"] #mainNavbar {
+  background-color: #212529;
+}
