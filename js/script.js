@@ -13,14 +13,14 @@
  *  1. PRODUCT DATA
  * ---------------------------------------------------------- */
 const products = [
-  { id: 1, name: "Wireless Headphones X9", price: 89.99, rating: 4.7, category: "electronics", tag: "Best Seller", img: "https://picsum.photos/seed/headphones/600/400" },
-  { id: 2, name: "Smart Watch Pro", price: 149.99, rating: 4.6, category: "electronics", tag: "New", img: "https://picsum.photos/seed/watch/600/400" },
-  { id: 3, name: "Classic Canvas Sneakers", price: 59.99, rating: 4.5, category: "fashion", tag: null, img: "https://picsum.photos/seed/sneakers/600/400" },
-  { id: 4, name: "Organic Cotton Tee Pack", price: 34.99, rating: 4.4, category: "fashion", tag: "Sale", img: "https://picsum.photos/seed/tshirt/600/400" },
-  { id: 5, name: "Nordic Table Lamp", price: 44.99, rating: 4.8, category: "home", tag: null, img: "https://picsum.photos/seed/lamp/600/400" },
-  { id: 6, name: "Ceramic Plant Pot Set", price: 27.99, rating: 4.3, category: "home", tag: "Eco", img: "https://picsum.photos/seed/pot/600/400" },
-  { id: 7, name: "Noise-Cancelling Earbuds", price: 69.99, rating: 4.7, category: "electronics", tag: "Hot", img: "https://picsum.photos/seed/earbuds/600/400" },
-  { id: 8, name: "Leather Weekender Bag", price: 119.99, rating: 4.6, category: "fashion", tag: null, img: "https://picsum.photos/seed/bag/600/400" },
+  { id: 1, name: "Wireless Headphones X9", price: 89.99, rating: 4.7, category: "electronics", tag: "Best Seller", img: "images/headphones.jpg" },
+  { id: 2, name: "Smart Watch Pro", price: 149.99, rating: 4.6, category: "electronics", tag: "New", img: "images/watch.jpg" },
+  { id: 3, name: "Classic Canvas Sneakers", price: 59.99, rating: 4.5, category: "fashion", tag: null, img: "images/sneakers.webp" },
+  { id: 4, name: "Organic Cotton Tee Pack", price: 34.99, rating: 4.4, category: "fashion", tag: "Sale", img: "images/tshirt.jpg" },
+  { id: 5, name: "Nordic Table Lamp", price: 44.99, rating: 4.8, category: "home", tag: null, img: "images/lamp.jpg" },
+  { id: 6, name: "Ceramic Plant Pot Set", price: 27.99, rating: 4.3, category: "home", tag: "Eco", img: "images/pot.jpg" },
+  { id: 7, name: "Noise-Cancelling Earbuds", price: 69.99, rating: 4.7, category: "electronics", tag: "Hot", img: "images/earbuds.webp" },
+  { id: 8, name: "Leather Weekender Bag", price: 119.99, rating: 4.6, category: "fashion", tag: null, img: "images/bag.jpg" },
 ];
 
 const cart = {}; // { productId: quantity }
